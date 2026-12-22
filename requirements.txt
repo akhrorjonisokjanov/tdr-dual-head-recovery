@@ -1,0 +1,6 @@
+# Versions used for the results in the article
+ultralytics==8.4.138
+torch==2.5.1
+scipy==1.15.3
+numpy
+opencv-python
