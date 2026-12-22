@@ -48,7 +48,7 @@ python check_two_heads.py --weights yolo26l.pt --images datasets/coco/images/val
 python cache_two_heads.py --weights yolo26l.pt  --mot_root datasets/MOT17/train --out cache_two_heads
 python cache_two_heads.py --weights yolo26l.pt  --mot_root datasets/MOT20/train --out cache_two_heads
 python cache_two_heads.py --weights yolo26l.pt  --mot_root datasets/DanceTrack/val --out cache_dance
-#    (repeat with yolov10l.pt)
+#    (repeat with yolov10l.pt; for MOT17, --seqs MOT17-02-DPM MOT17-04-DPM ... limits caching to the 7 DPM folders)
 
 # 3. main results and statistics (MOT17 + MOT20)
 python tdr_pilot.py  --cache cache_two_heads/yolo26l --mot17 datasets/MOT17/train --mot20 datasets/MOT20/train --all
@@ -85,6 +85,10 @@ Each script documents its options and outputs in its header.
 | `check_fused.py`, `check_final.py` | Timed (conv-BN fused) vs evaluated (unfused) models: detections, candidates and final outputs |
 | `env_info.py`, `verify_cache_weights.py` | Hardware/software versions, weight hashes, check that the caches match the weights |
 
+## License
+
+AGPL-3.0, the license of the Ultralytics library these scripts use. See `LICENSE`.
+
 ## Citation
 
-If you use this code, please cite the article.
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25517800 (all versions). Citation metadata is in `CITATION.cff`. If you use this code, please also cite the article.
