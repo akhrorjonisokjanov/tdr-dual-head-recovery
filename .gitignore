@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+datasets/
+cache_two_heads/
+cache_dance/
+*.pt
+*.npz
