@@ -110,7 +110,7 @@ def main():
     if mism == 0 and worst < 0.05:
         print("  SAME MODEL: the current file reproduces the cached outputs (differences at floating-point level).")
     else:
-        print("  DIFFERENT OUTPUTS: the current file does not reproduce the caches; report this before submission.")
+        print("  DIFFERENT OUTPUTS: the current file does not reproduce the caches; report this.")
 
 
 if __name__ == "__main__":

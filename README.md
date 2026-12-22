@@ -1,6 +1,6 @@
 # Temporally-Gated Dual-Head Recovery (TDR)
 
-Code for the article *Temporally-Gated Dual-Head Recovery: Reusing the One-to-Many Head to Reduce Fragmentation of NMS-Free Object Detectors in Video* (submitted to IEEE Access).
+Code for the article *Temporally-Gated Dual-Head Recovery: Reusing the One-to-Many Head to Reduce Fragmentation of NMS-Free Object Detectors in Video*.
 
 TDR runs on dual-head detectors (YOLO26-L, YOLOv10-L). It reports the one-to-one output and, for a box that was reported in the previous frame and is now missing, adds back a one-to-many candidate that overlaps the lost box. It needs no training and no full-frame NMS.
 
@@ -87,4 +87,4 @@ Each script documents its options and outputs in its header.
 
 ## Citation
 
-If you use this code, please cite the article (citation will be added on publication).
+If you use this code, please cite the article.

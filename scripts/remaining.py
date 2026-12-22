@@ -30,7 +30,7 @@ from scipy.stats import spearmanr, wilcoxon
 from tdr_pilot import (C, C_LOW, EVAL_IOU, R_MAX, SEQS17, SEQS20, TAU, Box, assign, candidates, evaluate,
                        hysteresis_dets, iou, load_cache, load_gt, remove_distractors, run, step)
 
-GAP_OK = 0.005   # largest precision/recall gap still labeled "matched" (manuscript V-D, placeholder value)
+GAP_OK = 0.005   # largest precision/recall gap still labeled "matched" (Section V-D)
 
 
 # ------------------------------------------------------------------ helpers
