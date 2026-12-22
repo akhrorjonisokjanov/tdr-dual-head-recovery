@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Temporally-Gated Dual-Head Recovery (TDR): code"
+abstract: "Code for Temporally-Gated Dual-Head Recovery: Reusing the One-to-Many Head to Reduce Fragmentation of NMS-Free Object Detectors in Video. It caches the outputs of both detector heads, runs TDR and the methods it is compared with, evaluates fragment error, detection rate, AP50, AP75, precision and recall, and measures end-to-end latency."
+authors:
+  - family-names: Isokjanov
+    given-names: Akhrorjon
+    affiliation: Pukyong National University
+  - family-names: Kim
+    given-names: Tae-Kook
+    affiliation: Pukyong National University
+  - family-names: Kim
+    given-names: Taewan
+    affiliation: Pukyong National University
+version: 1.0.1
+date-released: 2026-12-22
+license: AGPL-3.0-only
+repository-code: "https://github.com/akhrorjonisokjanov/tdr-dual-head-recovery"
+keywords:
+  - object detection
+  - NMS-free detection
+  - video
+  - YOLO26
+  - YOLOv10
