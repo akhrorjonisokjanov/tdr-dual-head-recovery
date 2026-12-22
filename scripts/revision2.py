@@ -265,7 +265,7 @@ def main():
     print("\n[B] paired comparisons (Wilcoxon over sequences, uncorrected; Holm over the two E_F tests below)")
     pe = {}
     # advance the bootstrap stream past two comparisons not reported in the article, so that the intervals below
-    # reproduce the published run exactly
+    # reproduce the run reported in the article exactly
     skip_comparisons(rng, len(seqs), 2)
     tP = np.mean([E["TDR"][s]["P"] for s in seqs])
     tR = np.mean([E["TDR"][s]["R"] for s in seqs])

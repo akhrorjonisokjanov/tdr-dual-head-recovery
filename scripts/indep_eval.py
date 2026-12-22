@@ -77,7 +77,7 @@ def main():
                                       f"{'MATCHED' if abs(gap) <= GAP_OK else 'NOT matched'}",
                                       E["TDR"], ev(G[cl][2], data), seqs, rng, rows)["EF"]
     # advance the bootstrap stream past a comparison not reported in the article, so that the intervals below
-    # reproduce the published run exactly
+    # reproduce the run reported in the article exactly
     skip_comparisons(rng, len(seqs), 1)
     Gn = {}
     for c in np.round(np.arange(0.05, 0.501, 0.01), 2):

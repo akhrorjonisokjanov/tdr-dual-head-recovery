@@ -173,7 +173,7 @@ def main():
     st, M = matched("matched R", "TDR", "SG-O2O", 1)
     ef_p["TDR-SG matched R (new)"] = compare("TDR - SG-O2O", st, E["TDR"], M, seqs, rng, rows)["EF"]
     # advance the bootstrap stream past three comparisons not reported in the article, so that the intervals below
-    # reproduce the published run exactly
+    # reproduce the run reported in the article exactly
     skip_comparisons(rng, len(seqs), 3)
     # 3 TDR - O2M+NMS matched P / R
     for label, idx in (("matched P", 0), ("matched R", 1)):
